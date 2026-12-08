@@ -6,9 +6,9 @@ import { unified } from '@astrojs/markdown-remark';
 import rehypeBaseLinks from './src/plugins/rehype-base-links.mjs';
 
 // 배포 위치는 환경변수로 바꾼다.
-// - GitHub Pages 기본 주소: SITE_URL=https://geniuskey.github.io BASE_PATH=/privacy-guide
+// - GitHub Pages 기본 주소: SITE_URL=https://pages.euiyun.com BASE_PATH=/privacy-guide
 // - 커스텀 도메인:          SITE_URL=https://privacy.euiyun.com BASE_PATH=/
-const site = process.env.SITE_URL ?? 'https://geniuskey.github.io';
+const site = process.env.SITE_URL ?? 'https://pages.euiyun.com';
 const base = process.env.BASE_PATH ?? '/privacy-guide';
 const repo = 'https://github.com/geniuskey/privacy-guide';
 
